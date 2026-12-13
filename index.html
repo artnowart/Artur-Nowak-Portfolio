@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap 5 CSS JavaScript for components -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<body class="bg-dark text-white">
+    <!-- Responsive Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">Artur Nowak</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+    <span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+            </li>
+        </ul>
+    </div>
+    </div>
+    
+</nav>
+<!-- Home Section- Introduction and  Navigation Buttons -->
+    <div id="home" class="container-fluid p-5 text-white" style="background-image: url('akif-waseem.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <h1>Artur Nowak</h1>
+    <h3 class="text-info fw-bold">ICT Support Engineer</h3>
+    <p>IT Support | Networking | Systems Administration</p>
+    <a href="#projects" class="btn btn-light">View Projects</a>
+    <a href="#contact" class="btn btn-outline-light">Contact Me</a>
+</div>
+    <!-- About Me: Bootstrap Grid and Profile Images -->
+        
+<div class="container-fluid px-5 py-4" id="about">
+    <div class="row align-items-center">
+        <div class="col-md-2">
+            <img src="photo_500px.jpg" class="rounded-circle" alt="Profile photo" width="140" height="140">
+        </div>
+        <div class="col-md-10 border-start border-secondary ps-4">
+            <h2 class="fw-bold">About Me</h2>
+            <p class="mb-0">
+                IT and Networking Technologies student with hands-on experience in IT support, networking, and systems administration.
+            </p>
+        </div>
+    </div>
+</div>
+<!--  Technical Skills: Bootstrap Accordion Component   -->
+        
+<div class="container-fluid px-4 py-4" id="skills">
+    <h2 class="fs-4 fw-bold text-white mb-3">Technical Skills</h2>
+<!-- Bootstrap Accordion for Expanding Skil Categories -->
+    <div class="accordion" id="skillsAccordion" data-bs-theme="dark">
+
+        <div class="accordion-item bg-dark border border-secondary rounded-3 mb-2 overflow-hidden">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-secondary text-white py-2 fs-6" type="button" data-bs-toggle="collapse" data-bs-target="#operatingSystems">
+                    Operating Systems
+                </button>
+            </h2>
+            <div id="operatingSystems" class="accordion-collapse collapse" data-bs-parent="#skillsAccordion">
+                <div class="accordion-body bg-dark text-white">
+                    Windows, macOS, Linux, Android
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item bg-dark border border-secondary rounded-3 mb-2 overflow-hidden">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-secondary text-white py-2 fs-6" type="button" data-bs-toggle="collapse" data-bs-target="#networking">
+                    Networking
+                </button>
+            </h2>
+            <div id="networking" class="accordion-collapse collapse" data-bs-parent="#skillsAccordion">
+                <div class="accordion-body bg-dark text-white">
+                    IP Addressing, VLANs, Routers, Switches, VPN, Wi-Fi, Network Troubleshooting
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item bg-dark border border-secondary rounded-3 mb-2 overflow-hidden">
+            <h2 class="accordion-header">
+                 <button class="accordion-button collapsed bg-secondary text-white py-2 fs-6" type="button" data-bs-toggle="collapse" data-bs-target="#microsoft">
+                    Microsoft &amp; Endpoint Management
+                </button>
+            </h2>
+            <div id="microsoft" class="accordion-collapse collapse" data-bs-parent="#skillsAccordion">
+                <div class="accordion-body bg-dark text-white">
+                    Microsoft 365, Active Directory, Intune, SCCM, ManageEngine Endpoint Central, Citrix
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item bg-dark border border-secondary rounded-3 mb-2 overflow-hidden">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed bg-secondary text-white py-2 fs-6" type="button" data-bs-toggle="collapse" data-bs-target="#cybersecurity">
+                    Cybersecurity &amp; Technical Tools
+                </button>
+            </h2>
+            <div id="cybersecurity" class="accordion-collapse collapse" data-bs-parent="#skillsAccordion">
+                <div class="accordion-body bg-dark text-white">
+                    Cybersecurity, Wireshark, PowerShell, SQL, Python, HTMLS
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Projects Section: Bootstrap Grid system and cards -->
+        <div class="container-fluid px-4 py-4" id="projects">
+    <h2 class="fs-4 fw-bold text-white mb-3">Projects</h2>
+<!-- Bootstrap Grid Layout -Responsive Project Cards -->
+    <div class="row g-2">
+
+        <div class="col-12 col-sm-6 col-lg-3">
+    <div class="card h-100 bg-dark text-white border-secondary">
+        <div class="card-body">
+
+            <h5 class="card-title fs-6 fw-bold text-info">
+                Motion Detection Camera with Alert
+            </h5>
+
+            <p class="card-text small">
+                Raspberry Pi 4 camera system designed to detect movement and send email alerts.
+            </p>
+
+            <button class="btn btn-outline-info btn-sm"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#motionCameraDetails">
+                View Details
+            </button>
+            <div class="collapse mt-3" id="motionCameraDetails">
+<!-- BOOTSTRAP COLLAPSE: project 1 images and description -->
+    <div class="border-top border-secondary pt-3">
+
+        <div class="row g-3">
+
+            <div class="col-12 col-md-6">
+                <img src="Raspberry Pi Camera Gimbal Assembly.png"
+                     class="img-fluid rounded-3 w-100"
+                     alt="Raspberry Pi Camera Gimbal Assembly">
+            </div>
+
+            <div class="col-12 col-md-6">
+                <img src="Student Photo Capture Interface1.png"
+                     class="img-fluid rounded-3 w-100"
+                     alt="Student Photo Capture Interface">
+            </div>
+
+        </div>
+
+        <h6 class="text-info fw-bold mt-3">Project Description</h6>
+
+        <p class="small">
+            The project used a Raspberry Pi 4 and camera module to detect
+            movement by comparing consecutive frames. When movement was
+            detected, the system captured a photograph or a 10-second
+            video and sent it to the user by email.
+        </p>
+
+    </div>
+
+</div>
+
+        </div>
+    </div>
+</div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+    <div class="card h-100 bg-dark text-white border-secondary">
+        <div class="card-body">
+
+            <h5 class="card-title fs-6 fw-bold text-info">
+                QR Code Generator
+            </h5>
+
+            <p class="card-text small">
+                Web application for generating and scanning QR codes.
+            </p>
+
+            <button class="btn btn-outline-info btn-sm"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#qrCodeDetails">
+                View Details
+            </button>
+
+            <div class="collapse mt-3" id="qrCodeDetails">
+
+                <div class="border-top border-secondary pt-3">
+
+                    <img src="QR Tools.png"
+                         class="img-fluid rounded-3 border border-secondary w-100"
+                         alt="QR Code Generator application">
+
+                    <h6 class="text-info fw-bold mt-3">
+                        Project Description
+                    </h6>
+
+                    <p class="small mb-0">
+                        The application includes a QR code generator
+                        with a download option, a QR code scanner
+                        for uploaded images, and a data management
+                        interface for viewing and editing recorded
+                        entries, including time-in and time-out details.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- PROJECT 3: VMware and Active Directory Environment -->
+        <div class="col-12 col-sm-6 col-lg-3">
+    <div class="card h-100 bg-dark text-white border-secondary">
+        <div class="card-body">
+
+            <h5 class="card-title fs-6 fw-bold text-info">
+                VMware and Active Directory Environment
+            </h5>
+
+            <p class="card-text small">
+                Virtual enterprise IT environment using VMware Workstation and Windows Server.
+            </p>
+
+            <button class="btn btn-outline-info btn-sm"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#vmwareDetails">
+                View Details
+            </button>
+
+            <div class="collapse mt-3" id="vmwareDetails">
+
+                <div class="border-top border-secondary pt-3">
+
+                    <img src="PRO WM.png"
+                         class="img-fluid rounded-3 border border-secondary w-100"
+                         alt="VMware and Active Directory Environment">
+
+                    <h6 class="text-info fw-bold mt-3">
+                        Project Description
+                    </h6>
+
+                    <p class="small mb-0">
+                        Designed and implemented a virtual enterprise IT environment using VMware Workstation and Windows Server. Configured Active Directory, DNS, DHCP, Group Policy, user authentication, security groups, NTFS permissions, and file sharing. Implemented BitLocker encryption and security policies to protect sensitive data and strengthen infrastructure security. Tested domain connectivity, access control, and troubleshooting in a simulated corporate environment.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+        
+
+    </div>
+</div>
+        <div class="container-fluid px-4 py-3" id="experience">
+
+    <h2 class="fs-4 fw-bold text-white mb-3">Professional Experience</h2>
+    <!-- Professional Achievement: Support Tickets Resolved -->
+
+<div class="row g-3 mb-4">
+
+    <div class="col-12 col-md-4">
+
+        <div class="card h-100 bg-dark text-white border border-secondary rounded-3">
+
+            <div class="card-body">
+
+                <h3 class="text-info fw-bold mb-1">5,000+</h3>
+
+                <h5 class="card-title fs-6 fw-bold">
+                    Tickets Resolved
+                </h5>
+
+                <p class="card-text small mb-0">
+                    IT Support and Technical Troubleshooting
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <div class="accordion mb-4" id="experienceAccordion" data-bs-theme="dark">
+        <div class="accordion-item border border-secondary rounded-3 overflow-hidden" style="background-color: #111d2d;">
+
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed text-white" style="background-color: #111d2d;" type="button" data-bs-toggle="collapse" data-bs-target="#experienceDetails">
+                    IT Support and Networking Experience
+                </button>
+            </h2>
+
+            <div id="experienceDetails" class="accordion-collapse collapse" data-bs-parent="#experienceAccordion">
+                <div class="accordion-body text-white" style="background-color: #111d2d;">
+                    <p>IT Support Engineer | ERGO</p>
+                    <p>IT Support Technician | Green IT / Phonixrm</p>
+                    <p>IT Technical Support Intern | Kildare County Council</p>
+                    <p>Security Technical Support | G4S</p>
+                    <p>Computer Network Technician | Self-employed</p>
+                    <p class="mb-0">Personal Assistant, Tech Support | IWA Ireland</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<div class="container-fluid px-4 py-3" id="education">
+
+    <div class="row g-4">
+
+        <div class="col-12 col-md-6">
+
+            <h2 class="fs-4 fw-bold text-white mb-2">Education</h2>
+            <div class="bg-info mb-3" style="height: 3px; width: 36px;"></div>
+<!-- BOOTSTRAP GRID: two-column layout for Education and Certifications -->
+            <div class="card text-white border border-secondary rounded-3 mb-3" style="background-color: #111d2d;">
+                <div class="card-body py-3">
+                    <h5 class="card-title fs-6 fw-bold">Bachelor of Technology</h5>
+                    <p class="card-text small mb-0">Networking Technologies | TU Dublin | 2023 to 2025</p>
+                </div>
+            </div>
+
+            <div class="card text-white border border-secondary rounded-3 mb-3" style="background-color: #111d2d;">
+                <div class="card-body py-3">
+                    <h5 class="card-title fs-6 fw-bold">Computer Networking &amp; Cybersecurity</h5>
+                    <p class="card-text small mb-0">Dublin Killester College | 2022 to 2023</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="col-12 col-md-6" id="certifications">
+
+            <h2 class="fs-4 fw-bold text-white mb-2">Certifications</h2>
+            <div class="bg-info mb-3" style="height: 3px; width: 36px;"></div>
+
+            <div class="card text-white border border-secondary rounded-3 mb-2" style="background-color: #111d2d;">
+                <div class="card-body py-3">
+                    <h5 class="card-title fs-6 fw-bold mb-0">Microsoft Active Directory (Server 2019)</h5>
+                </div>
+            </div>
+
+            <div class="card text-white border border-secondary rounded-3 mb-2" style="background-color: #111d2d;">
+                <div class="card-body py-3">
+                    <h5 class="card-title fs-6 fw-bold mb-0">ManageEngine Endpoint Central 11 &amp; IT Desk Endpoint Central</h5>
+                </div>
+            </div>
+
+            <div class="card text-white border border-secondary rounded-3 mb-2" style="background-color: #111d2d;">
+                <div class="card-body py-3">
+                    <h5 class="card-title fs-6 fw-bold mb-0">CompTIA A+ and Network+ Security+</h5>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="container-fluid px-4 py-4" id="contact">
+
+    <h2 class="fs-4 fw-bold text-white mb-2">Contact</h2>
+
+    <div class="border-bottom border-info border-3 mb-4" style="width: 65px;"></div>
+
+    <div class="row justify-content-center g-4">
+
+        <div class="col-12 col-md-3">
+            <a href="mailto:artnowart@gmail.com?subject=Portfolio%20Enquiry"
+               class="btn btn-primary fs-5 py-2 w-100 d-flex align-items-center justify-content-center gap-3"
+                <span class="fs-3">&#9993;</span>
+                <span>Send Email</span>
+            </a>
+        </div>
+
+        <div class="col-12 col-md-3">
+            <a href="https://www.linkedin.com/in/artur-nowak-31b469293/"
+               target="_blank"
+               class="btn btn-outline-info fs-5 py-2 w-100 d-flex align-items-center justify-content-center gap-3"
+                <span class="fw-bold fs-3">in</span>
+                <span>LinkedIn</span>
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
